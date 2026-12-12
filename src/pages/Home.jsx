@@ -1,5 +1,6 @@
 import programmer from '../assets/programmer.svg';
 import { Link } from 'react-router-dom';
+import { getAge } from '../utils/age';
 
 export default function Home() {
     return (
@@ -16,7 +17,7 @@ export default function Home() {
                         <h2 className="mb-6 text-xl md:text-3xl font-medium">Developer & Freelancer</h2>
                     </header>
                     <p className="mb-6 text-sm md:text-base">
-                        Aspiring 20-year-old developer and student based in Austria and I am<br />
+                        Aspiring {getAge()}-year-old developer and student based in Austria and I am<br />
                         passionate about innovative solutions and <br />
                         continuously learning new technologies.
                     </p>
